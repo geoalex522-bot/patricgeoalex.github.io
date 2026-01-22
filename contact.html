@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Contact — Book a Free Consultation</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Book a Free Consultation</h1>
+    <!-- Example form: replace action with your endpoint (Formspree, Netlify forms, server endpoint) -->
+    <form action="https://formspree.io/f/your-form-id" method="POST" aria-label="Contact form">
+      <label for="name">Full name</label><br>
+      <input id="name" name="name" required /><br><br>
+
+      <label for="email">Email</label><br>
+      <input id="email" name="email" type="email" required /><br><br>
+
+      <label for="phone">Phone</label><br>
+      <input id="phone" name="phone" type="tel" /><br><br>
+
+      <label for="message">Message</label><br>
+      <textarea id="message" name="message" rows="5"></textarea><br><br>
+
+      <button type="submit" class="cta">Request Consultation</button>
+    </form>
+    <p>Or contact directly: <a href="tel:+971502487103">+971 50 248 7103</a> | <a href="mailto:patric.geoalex@huspy.io">patric.geoalex@huspy.io</a></p>
+  </main>
+</body>
+</html>
